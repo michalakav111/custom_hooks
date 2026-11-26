@@ -1,0 +1,79 @@
+
+/* General */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f5fb;
+  color: #252641;
+}
+
+/* Main container */
+.container {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 35px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(40, 40, 80, 0.08);
+  text-align: center;
+}
+
+/* Headings */
+h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #5146a5;
+  margin-bottom: 25px;
+}
+
+h2 {
+  font-size: 24px;
+  color: #37345f;
+  margin-bottom: 20px;
+}
+
+h3 {
+  font-size: 19px;
+  color: #625d85;
+}
+
+/* Buttons */
+button {
+  background: #6658c9;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  margin: 8px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #5144ad;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(102, 88, 201, 0.25);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+button:focus-visible {
+  outline: 3px solid #aaa1f0;
+  outline-offset: 3px;
+}
+
+/* Display values */
+.value {
+  font-size: 28px;
+  font-weight: bold;
+  color: #6658c9;
+  margin: 20px 0;
+}
